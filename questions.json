@@ -1,0 +1,207 @@
+{
+  "heading": "G3_Addition and Subtraction Word Problems",
+  "topics": [
+    {
+        "heading": "Addition and Subtraction Word Problems",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The friends found 47 silver keys near the gate.<br>They found 16 more keys behind the tree.<br>What is the total number of keys now?"
+    ],
+    "options": [
+      { "text": "53" },
+      { "text": "63" },
+      { "text": "61" },
+      { "text": "73" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The friends collected 38 magic stones by the slide.<br>They picked up 29 more near the swings.<br>Altogether, how many stones did they collect?"
+    ],
+    "options": [
+      { "text": "53" },
+      { "text": "63" },
+      { "text": "67" },
+      { "text": "43" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The friends gathered 88 magic leaves. The witch made 37 leaves vanish.<br>How many leaves are left?"
+    ],
+    "options": [
+      { "text": "52" },
+      { "text": "61" },
+      { "text": "41" },
+      { "text": "51" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "There were 79 glowing lights on the cage.<br>After one puzzle was solved, 26 lights went out.<br>How many lights are still glowing?"
+    ],
+    "options": [
+      { "text": "43" },
+      { "text": "53" },
+      { "text": "63" },
+      { "text": "33" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The friends counted 52 gold coins near the fountain.<br>They discovered 19 more coins in the sand.<br>They also saw 14 birds flying overhead.<br>How many gold coins did they count in all?"
+    ],
+    "options": [
+      { "text": "71" },
+      { "text": "85" },
+      { "text": "66" },
+      { "text": "61" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The friends picked up 72 shiny stones.<br>They used 29 stones to break part of the spell.<br>They also saw 16 butterflies near the trees.<br>How many shiny stones do they still have?"
+    ],
+    "options": [
+      { "text": "47" },
+      { "text": "53" },
+      { "text": "43" },
+      { "text": "33" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "At the beginning, the friends had 46 magic keys.<br>After searching the park, their number grew to 79 keys.<br>How many keys did they find during the search?"
+    ],
+    "options": [
+      { "text": "33" },
+      { "text": "23" },
+      { "text": "43" },
+      { "text": "37" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "There were 52 glowing lights on the cage.<br>After solving a puzzle, the cage showed 81 lights.<br>How many lights turned on?"
+    ],
+    "options": [
+      { "text": "39" },
+      { "text": "29" },
+      { "text": "19" },
+      { "text": "34" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The friends were holding 57 silver coins. Later, the total climbed to 92 coins.<br>What number of coins was added?"
+    ],
+    "options": [
+      { "text": "25" },
+      { "text": "45" },
+      { "text": "35" },
+      { "text": "30" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The friends had 93 magic stars.<br>After part of the spell broke, 68 stars were still shining.<br>How many stars faded away?"
+    ],
+    "options": [
+      { "text": "45" },
+      { "text": "35" },
+      { "text": "15" },
+      { "text": "25" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "There were 87 glowing sparkles around the cage.<br>Later, only 59 sparkles remained.<br>How many sparkles disappeared?"
+    ],
+    "options": [
+      { "text": "38" },
+      { "text": "18" },
+      { "text": "28" },
+      { "text": "24" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The friends found 74 silver rings.<br>At the end, 47 rings were left.<br>How many rings were used?"
+    ],
+    "options": [
+      { "text": "34" },
+      { "text": "37" },
+      { "text": "17" },
+      { "text": "27" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "At first, the friends had 34 glowing crystals.<br>After solving a riddle, the number rose to 76 crystals.<br>By how much did it increase?"
+    ],
+    "options": [
+      { "text": "32" },
+      { "text": "52" },
+      { "text": "42" },
+      { "text": "46" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The magic score began at 58 points.<br>Later, it climbed to 93 points.<br>What was the increase in points?"
+    ],
+    "options": [
+      { "text": "25" },
+      { "text": "35" },
+      { "text": "45" },
+      { "text": "55" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "At the start, the cage shone with 96 bright lights.<br>After another puzzle was solved, only 67 lights were glowing.<br>By how much did the number of lights drop?"
+    ],
+    "options": [
+      { "text": "49" },
+      { "text": "39" },
+      { "text": "19" },
+      { "text": "29" }
+    ],
+    "answer": 3
+  }
+]
+
+
+      }
+  ]
+}
